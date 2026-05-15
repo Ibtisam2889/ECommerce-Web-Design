@@ -1,10 +1,12 @@
+import { Facebook, FacebookIcon, InstagramIcon, LucideFacebook, Twitter, TwitterIcon } from "lucide-react";
+
 function Footer() {
   const footerStyle = {
-    backgroundColor: "#1a1a1a",
-    color: "#e0e0e0",
+    backgroundColor: "white",
+    color: "#333",
     padding: "50px 30px 20px",
     marginTop: "80px",
-    borderTop: "3px solid #0066cc",
+    borderTop: "1px solid #e5e5e5",
   };
 
   const footerContainerStyle = {
@@ -28,7 +30,7 @@ function Footer() {
   const footerTitleStyle = {
     fontSize: "16px",
     fontWeight: 700,
-    color: "white",
+    color: "#1a1a1a",
     margin: 0,
     paddingBottom: "10px",
     borderBottom: "2px solid #0066cc",
@@ -39,7 +41,7 @@ function Footer() {
     fontSize: "14px",
     lineHeight: 1.6,
     margin: 0,
-    color: "#b0b0b0",
+    color: "#666",
   };
 
   const footerListStyle = {
@@ -52,7 +54,7 @@ function Footer() {
   };
 
   const footerLinkStyle = {
-    color: "#b0b0b0",
+    color: "#0066cc",
     textDecoration: "none",
     fontSize: "14px",
     transition: "all 0.3s ease",
@@ -64,7 +66,7 @@ function Footer() {
     fontSize: "13px",
     lineHeight: 1.8,
     margin: 0,
-    color: "#b0b0b0",
+    color: "#666",
   };
 
   const socialLinksStyle = {
@@ -103,7 +105,7 @@ function Footer() {
   const footerBottomPStyle = {
     margin: 0,
     fontSize: "13px",
-    color: "#808080",
+    color: "#666",
   };
 
   const footerLinksStyle = {
@@ -114,19 +116,19 @@ function Footer() {
   };
 
   const footerLinkBottomStyle = {
-    color: "#808080",
+    color: "#0066cc",
     textDecoration: "none",
     fontSize: "13px",
     transition: "color 0.3s ease",
   };
 
   const dividerStyle = {
-    color: "#404040",
+    color: "#ccc",
   };
 
   return (
     <>
-      <style>{`
+      {/* <style>{`
         .footer-list a::before {
           content: '→';
           position: absolute;
@@ -227,7 +229,7 @@ function Footer() {
             font-size: 11px;
           }
         }
-      `}</style>
+      `}</style> */}
 
       <footer style={footerStyle} className="footer">
         <div style={footerContainerStyle}>
@@ -255,14 +257,14 @@ function Footer() {
                   className="social-icon"
                   style={socialIconStyle}
                 >
-                  𝕏
+                  <TwitterIcon/>
                 </a>
                 <a
                   href="#instagram"
                   className="social-icon"
                   style={socialIconStyle}
                 >
-                  📷
+                  <InstagramIcon/>
                 </a>
                 <a
                   href="#linkedin"
